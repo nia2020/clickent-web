@@ -168,9 +168,26 @@ export type NewsItem = {
   title: string;
   excerpt: string;
   body: string[];
+  attachment?: { href: string; label: string };
 };
 
 export const newsItems: NewsItem[] = [
+  {
+    id: "general-employer-action-plan-2026",
+    date: "2026.12.28",
+    dateIso: "2026-12-28",
+    category: "お知らせ",
+    title: "一般事業主行動計画を策定しました",
+    excerpt: "仕事と子育てを両立し、安心して働き続けられる職場づくりに向け、一般事業主行動計画を策定しました。",
+    body: [
+      "仕事と子育てを両立し、安心して働き続けられる職場づくりに向け、一般事業主行動計画を策定しました。",
+      "計画期間：2027年1月1日〜2028年12月31日",
+    ],
+    attachment: {
+      href: "/documents/general-employer-action-plan-2027-2028.pdf",
+      label: "一般事業主行動計画（PDF）を見る",
+    },
+  },
   {
     id: "year-end-holiday-2026",
     date: "2026.11.12",

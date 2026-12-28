@@ -80,6 +80,16 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
                 {item.body.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
+                {item.attachment && (
+                  <p>
+                    <a
+                      href={item.attachment.href}
+                      className="font-semibold text-orange-600 underline underline-offset-4 transition hover:text-orange-700"
+                    >
+                      {item.attachment.label}
+                    </a>
+                  </p>
+                )}
               </div>
             </article>
           </FadeIn>
